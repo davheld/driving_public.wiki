@@ -4,7 +4,7 @@ These instructions are currently being updated as the repository changes, if any
 
 The only tested system for running software is currently 64-bit Ubuntu 12.04. In general it should build on most *NIX distributions with the appropriate libraries and tools installed. It should even work in and Mac OSX. Note that you will need proper 3D graphics / hardware acceleration to be able to run rviz, the visualization software.
 
-In particular, it will not work with Ubuntu 14.04 and older!
+In particular, it will not work with Ubuntu 14.04 and newer!
 
 # Setup
 
